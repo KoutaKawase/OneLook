@@ -2,7 +2,13 @@
 {
   "links": [
     {
-      "name": "Oxford Learner's Dictionaries",
+      "name": "Oxford Learner's Dictionaries(English)",
+      "category": "Dictionaries",
+      "url_template": "https://www.oxfordlearnersdictionaries.com/definition/english/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "Oxford Learner's Dictionaries(American English)",
       "category": "Dictionaries",
       "url_template": "https://www.oxfordlearnersdictionaries.com/definition/american_english/{query}",
       "query_encoding": "path"
@@ -17,6 +23,12 @@
       "name": "Cambridge Learner’s Dictionary",
       "category": "Dictionaries",
       "url_template": "https://dictionary.cambridge.org/dictionary/learner-english/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "Cambridge Learner’s Dictionary(Japanese)",
+      "category": "Dictionaries",
+      "url_template": "https://dictionary.cambridge.org/dictionary/english-japanese/{query}",
       "query_encoding": "path"
     },
     {
@@ -62,6 +74,18 @@
       "query_encoding": "path"
     },
     {
+      "name": "Longman dictionary(English to Japanese)",
+      "category": "Dictionaries",
+      "url_template": "https://www.ldoceonline.com/dictionary/english-japanese/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "Longman dictionary(Japanese to English)",
+      "category": "Dictionaries",
+      "url_template": "https://www.ldoceonline.com/dictionary/japanese-english/{query}",
+      "query_encoding": "path"
+    },
+    {
       "name": "The Britannica Dictionary",
       "category": "Dictionaries",
       "url_template": "https://www.britannica.com/dictionary/{query}",
@@ -77,6 +101,30 @@
       "name": "wordreference.com",
       "category": "Dictionaries",
       "url_template": "https://www.wordreference.com/definition/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "wordreference.com(English to Japanese)",
+      "category": "Dictionaries",
+      "url_template": "https://www.wordreference.com/enja/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "wordreference.com(Japanese to English)",
+      "category": "Dictionaries",
+      "url_template": "https://www.wordreference.com/jaen/{query}",
+      "query_encoding": "path"
+    },
+    {
+      "name": "英辞郎",
+      "category": "Dictionaries",
+      "url_template": "https://eow.alc.co.jp/search?q={query}",
+      "query_encoding": "query"
+    },
+    {
+      "name": "Weblio dictionary",
+      "category": "Dictionaries",
+      "url_template": "https://ejje.weblio.jp/content/{query}",
       "query_encoding": "path"
     },
     {

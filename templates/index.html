@@ -24,6 +24,8 @@
         placeholder="Enter a word or phrase"
         maxlength="100"
         autocomplete="off"
+        spellcheck="true"
+        lang="en"
         required
       >
       <button type="submit">Search</button>
@@ -38,7 +40,9 @@
             <h2>{{.Category}}</h2>
             <ul>
               {{range .Links}}
-                <li><a href="{{.URL}}" target="_blank" rel="noopener noreferrer">{{.Name}}</a></li>
+                <li>
+                	<a href="{{.URL}}" rel="noopener noreferrer">{{.Name}}</a>
+                </li>
               {{end}}
             </ul>
           </section>
