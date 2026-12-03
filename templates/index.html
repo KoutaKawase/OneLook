@@ -31,6 +31,16 @@
       <button type="submit">Search</button>
     </form>
 
+    <div class="is-oxford">
+		{{if .IsOxford3000}}
+    	<p title="Oxford 3000">🗝️</p>
+    {{end}}
+
+    {{if .IsOxford5000}}
+    	<p title="Oxford 5000">🔑</p>
+    {{end}}
+    </div>
+
     {{if .Error}}
       <p class="error" role="alert">{{.Error}}</p>
     {{else if .Groups}}

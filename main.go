@@ -26,9 +26,11 @@ var templatesFS embed.FS
 var staticFS embed.FS
 
 type PageData struct {
-	Query  string
-	Groups []LinkGroup
-	Error  string
+	Query        string
+	Groups       []LinkGroup
+	Error        string
+	IsOxford3000 bool
+	IsOxford5000 bool
 }
 
 func main() {
@@ -73,6 +75,8 @@ func main() {
 			status = http.StatusBadRequest
 		} else if query != "" {
 			data.Groups = groupLinks(links, query)
+			data.IsOxford3000 = IsOxford3000(data.Query)
+			data.IsOxford5000 = IsOxford5000(data.Query)
 		}
 
 		w.Header().Set("Content-Type", "text/html; charset=utf-8")
